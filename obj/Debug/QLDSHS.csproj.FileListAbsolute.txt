@@ -1,0 +1,8 @@
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\bin\Debug\QLDSHS.exe.config
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\bin\Debug\QLDSHS.exe
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\bin\Debug\QLDSHS.pdb
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\obj\Debug\QLDSHS.csproj.AssemblyReference.cache
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\obj\Debug\QLDSHS.csproj.CoreCompileInputs.cache
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\obj\Debug\QLDSHS.exe
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\obj\Debug\QLDSHS.pdb
+C:\Users\Asus ROG Gaming\source\repos\QLDSHS\obj\Debug\QLDSHS.exe.config
